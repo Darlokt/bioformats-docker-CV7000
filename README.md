@@ -6,9 +6,9 @@ This repository packages the checked-in CV7000 build of bioformats2raw
 ## Use the published image
 
 ```bash
-docker pull ghcr.io/Darlokt/bioformats2raw-cv7000:0.13.0-cv7000-snapshot
+docker pull ghcr.io/darlokt/bioformats2raw-cv7000:0.13.0-cv7000-snapshot
 docker run --rm \
-  ghcr.io/Darlokt/bioformats2raw-cv7000:0.13.0-cv7000-snapshot \
+  ghcr.io/darlokt/bioformats2raw-cv7000:0.13.0-cv7000-snapshot \
   bioformats2raw --help
 ```
 
@@ -35,7 +35,7 @@ Run the **Publish OCI image** workflow manually from GitHub Actions. It builds
 and publishes:
 
 ```text
-ghcr.io/Darlokt/bioformats2raw-cv7000:0.13.0-cv7000-snapshot
+ghcr.io/darlokt/bioformats2raw-cv7000:0.13.0-cv7000-snapshot
 ```
 
 The workflow uses the repository `GITHUB_TOKEN`, publishes OCI media types, and
